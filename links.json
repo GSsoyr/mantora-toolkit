@@ -1,0 +1,316 @@
+{
+  "brave": {
+    "id": "brave",
+    "type": "brave-latest",
+    "installArgs": "/silent /install"
+  },
+  "firefox": {
+    "id": "firefox",
+    "type": "firefox-latest",
+    "installArgs": "/S"
+  },
+  "firefoxdev": {
+    "id": "firefoxdev",
+    "url": "https://download.mozilla.org/?product=firefox-devedition-latest&os=win64&lang=en-US",
+    "type": "setup",
+    "installArgs": "/S"
+  },
+  "zen": {
+    "id": "zen",
+    "url": "https://github.com/zen-browser/desktop/releases/latest/download/zen.installer.exe",
+    "type": "setup"
+  },
+  "thorium": {
+    "id": "thorium",
+    "url": "https://github.com/Alex313031/Thorium-Win/releases/download/M138.0.7204.303/thorium_AVX2_mini_installer.exe",
+    "type": "setup"
+  },
+  "epic": {
+    "id": "epic",
+    "url": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.exe",
+    "type": "setup"
+  },
+  "steam": {
+    "id": "steam",
+    "url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+    "type": "setup",
+    "installArgs": "/S"
+  },
+  "riot": {
+    "id": "riot",
+    "url": "https://valorant.secure.dyn.riotcdn.net/channels/public/x/installer/current/live.live.na.exe",
+    "type": "setup",
+    "installArgs": "/silent"
+  },
+  "ea": {
+    "id": "ea",
+    "url": "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EAappInstaller.exe",
+    "type": "setup",
+    "installArgs": "/S"
+  },
+  "ubisoft": {
+    "id": "ubisoft",
+    "url": "https://ubistatic3-a.akamaihd.net/orbit/launcher_installer/UbisoftConnectInstaller.exe",
+    "type": "setup"
+  },
+  "battlenet": {
+    "id": "battlenet",
+    "url": "https://battle.net/download/getInstallerForGame?os=win&gameProgram=BATTLENET_APP&version=Live",
+    "type": "setup"
+  },
+  "discord": {
+    "id": "discord",
+    "url": "https://discord.com/api/download?platform=win",
+    "type": "setup",
+    "installArgs": "-s"
+  },
+  "vesktop": {
+    "id": "vesktop",
+    "url": "https://vencord.dev/download/vesktop/universal/windows",
+    "type": "setup"
+  },
+  "autoruns": {
+    "id": "autoruns",
+    "url": "https://download.sysinternals.com/files/Autoruns.zip",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\Autoruns"
+  },
+  "cru": {
+    "id": "cru",
+    "url": "https://customresolutionutility.net/",
+    "type": "url-page",
+    "linkContains": "cru-",
+    "extractPath": "%USERPROFILE%\\Downloads\\CRU"
+  },
+  "rustdesk": {
+    "id": "rustdesk",
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-x86_64.exe",
+    "type": "exe"
+  },
+  "anydesk": {
+    "id": "anydesk",
+    "url": "https://download.anydesk.com/AnyDesk.exe",
+    "type": "setup"
+  },
+  "hwinfo": {
+    "id": "hwinfo",
+    "url": "https://www.sac.sk/files.php?d=13&l=H",
+    "type": "url-page",
+    "linkContains": "x.exe",
+    "installArgs": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
+  },
+  "zentimings": {
+    "id": "zentimings",
+    "url": "https://github.com/irusanov/ZenTimings/releases/download/v1.39/ZenTimings_v1.39.zip",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\Zentimings"
+  },
+  "asrock306": {
+    "id": "asrock306",
+    "url": "https://download.asrock.com/Utility/Formula/TimingConfigurator(v3.0.6).zip",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\ASRock TC v3.0.6"
+  },
+  "asrock403": {
+    "id": "asrock403",
+    "url": "https://download.asrock.com/Utility/Formula/TimingConfigurator(v4.0.3).zip",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\ASRock TC v4.0.3"
+  },
+  "asrock404": {
+    "id": "asrock404",
+    "url": "https://download.asrock.com/Utility/Formula/TimingConfigurator(v4.0.4).zip",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\ASRock TC v4.0.4"
+  },
+  "asrock4010": {
+    "id": "asrock4010",
+    "url": "https://web.archive.org/web/20211010085116/http://picx.xfastest.com/nickshih/asrock/AsrTCSetup(v4.0.10).rar",
+    "type": "rar",
+    "extractPath": "%USERPROFILE%\\Downloads\\ASRock TC v4.0.10"
+  },
+  "asrock4014": {
+    "id": "asrock4014",
+    "url": "https://picx.xfastest.com/nickshih/asrock/AsrTCSetup(v4.0.14).rar",
+    "type": "rar",
+    "extractPath": "%USERPROFILE%\\Downloads\\ASRock TC v4.0.14"
+  },
+  "cpuz": {
+    "id": "cpuz",
+    "url": "https://download.cpuid.com/cpu-z/cpu-z_2.20.1-en.exe",
+    "type": "setup",
+    "installArgs": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
+  },
+  "gpuz": {
+    "id": "gpuz",
+    "url": "https://www.techpowerup.com/download/techpowerup-gpu-z/",
+    "type": "url-page",
+    "linkContains": "GPU-Z."
+  },
+  "ramtestpro": {
+    "id": "ramtestpro",
+    "url": "https://pcstonks.com/s/C7iQng",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\RAM Test pro"
+  },
+  "occt": {
+    "id": "occt",
+    "url": "https://www.ocbase.com/download/edition:Personal/os:Windows",
+    "type": "url"
+  },
+  "prime95": {
+    "id": "prime95",
+    "url": "https://www.mersenne.org/download/",
+    "type": "url-page",
+    "linkContains": "win64.zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\Prime95"
+  },
+  "capframex": {
+    "id": "capframex",
+    "url": "https://github.com/CXWorld/CapFrameX/releases/download/v1.8.5/release_1.8.5_installer.zip",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\capframex"
+  },
+  "furmark": {
+    "id": "furmark",
+    "url": "https://geeks3d.com/furmark/downloads/",
+    "type": "url-page",
+    "linkContains": "geeks3d.com/dl",
+    "extractPath": "%USERPROFILE%\\Downloads\\FurMark"
+  },
+  "unigine": {
+    "id": "unigine",
+    "url": "https://assets.unigine.com/d/Unigine_Superposition-1.1.exe",
+    "type": "setup",
+    "installArgs": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
+  },
+  "xperf": {
+    "id": "xperf",
+    "url": "https://github.com/GSsoyr/mantora-toolkit/releases/download/files/Xperf.zip",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\xperf"
+  },
+  "msiafterburner": {
+    "id": "msiafterburner",
+    "url": "https://ftp.nluug.nl/pub/games/PC/guru3d/afterburner/%5BGuru3D%5D-MSIAfterburnerSetup466Build16757.zip",
+    "type": "zip"
+  },
+  "fancontrol": {
+    "id": "fancontrol",
+    "url": "https://github.com/Rem0o/FanControl.Releases/releases/download/V275/FanControl_275_net_10_0_Installer.exe",
+    "type": "setup"
+  },
+  "msiutilityv3": {
+    "id": "msiutilityv3",
+    "url": "https://www.mediafire.com/file/ewpy1p0rr132thk/MSI_util_v3.zip/file",
+    "type": "url-page",
+    "linkContains": "MSI_util_v3.zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\MSI-Utility-v3"
+  },
+  "interruptaffinity": {
+    "id": "interruptaffinity",
+    "url": "https://github.com/GSsoyr/mantora-toolkit/releases/download/files/intPolicy_x64.exe",
+    "type": "setup"
+  },
+  "nvidiacontrolpanel": {
+    "id": "nvidiacontrolpanel",
+    "url": "https://github.com/GSsoyr/mantora-toolkit/releases/download/files/NVIDIA_Control_Panel.exe",
+    "type": "setup"
+  },
+  "nvidiaprofileinspector": {
+    "id": "nvidiaprofileinspector",
+    "url": "https://github.com/Orbmu2k/nvidiaProfileInspector/releases/download/v3.0.1.13/nvidiaProfileInspector.zip",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\nvidiaProfileInspector"
+  },
+  "nvcleanstall": {
+    "id": "nvcleanstall",
+    "url": "https://www.techpowerup.com/download/techpowerup-nvcleanstall/",
+    "type": "url-page",
+    "linkContains": "NVCleanstall"
+  },
+  "vscode": {
+    "id": "vscode",
+    "url": "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-user",
+    "type": "setup",
+    "installArgs": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /MERGETASKS=!runcode"
+  },
+  "visualstudio": {
+    "id": "visualstudio",
+    "url": "https://c2rsetup.officeapps.live.com/c2r/downloadVS.aspx?sku=community&channel=stable&version=VS18&source=VSLandingPage&cid=2500",
+    "type": "setup"
+  },
+  "cursor": {
+    "id": "cursor",
+    "url": "https://cursor.com/api/download?platform=win32-x64&releaseTrack=stable",
+    "type": "cursor-api",
+    "installArgs": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /MERGETASKS=!runcode"
+  },
+  "obs": {
+    "id": "obs",
+    "url": "https://cdn-fastly.obsproject.com/downloads/OBS-Studio-32.1.2-Windows-x64-Installer.exe",
+    "type": "setup"
+  },
+  "radeontuner": {
+    "id": "radeontuner",
+    "url": "https://github.com/dumbie/RadeonTuner/releases/download/release/RadeonTuner.zip",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\RadeonTuner"
+  },
+  "radeonslimmer": {
+    "id": "radeonslimmer",
+    "url": "https://github.com/GSDragoon/RadeonSoftwareSlimmer/releases/download/1.12.0/RadeonSoftwareSlimmer_1.12.0_net80.zip",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\RadeonSlimmer"
+  },
+  "gointerruptpolicy": {
+    "id": "gointerruptpolicy",
+    "url": "https://github.com/spddl/GoInterruptPolicy/releases/download/v1.9.0/GoInterruptPolicy.exe",
+    "type": "exe"
+  },
+  "spotify": {
+    "id": "spotify",
+    "url": "https://download.scdn.co/SpotifySetup.exe",
+    "type": "setup"
+  },
+  "spotx": {
+    "id": "spotx",
+    "url": "https://github.com/SpotX-Official/SpotX/releases/download/1.9/Install_New_theme.bat",
+    "type": "bat"
+  },
+  "applemusic": {
+    "id": "applemusic",
+    "url": "ms-windows-store://pdp/?productid=9PFHDD62MXS1",
+    "type": "store"
+  },
+  "crunchyroll": {
+    "id": "crunchyroll",
+    "url": "ms-windows-store://pdp/?productid=9WZDNCRFJ15T",
+    "type": "store"
+  },
+  "mpv": {
+    "id": "mpv",
+    "url": "https://gitgud.io/api/v4/projects/45219/packages/generic/mpv-manager/v1.2.0/mpv-manager-v1.2.0-win-x86_64.zip",
+    "type": "zip",
+    "extractPath": "%USERPROFILE%\\Downloads\\mpv"
+  },
+  "heaven": {
+    "id": "heaven",
+    "url": "https://assets.unigine.com/d/Unigine_Heaven-4.0.exe",
+    "type": "setup",
+    "installArgs": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
+  },
+  "librewolf": {
+    "id": "librewolf",
+    "url": "https://dl.librewolf.net/librewolf/155.0.1-1/librewolf-155.0.1-1-windows-x86_64-setup.exe",
+    "type": "setup",
+    "installArgs": "/S"
+  },
+  "throttlestop": {
+    "id": "throttlestop",
+    "url": "https://www.techpowerup.com/download/techpowerup-throttlestop/",
+    "type": "url-page",
+    "linkContains": "ThrottleStop_",
+    "extractPath": "%USERPROFILE%\\Downloads\\throttlestop"
+  }
+}
